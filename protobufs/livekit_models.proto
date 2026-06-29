@@ -198,8 +198,12 @@ message ParticipantInfo {
 
   // protocol version used for client feature compatibility
   int32 client_protocol = 20;
- 
-  // NEXT_ID: 21
+
+  // raw per-participant call analytics; only populated in the
+  // participant_left / participant_connection_aborted webhook payload
+  ParticipantAnalytics analytics = 21;
+
+  // NEXT_ID: 22
 }
 
 enum TrackType {
@@ -850,4 +854,93 @@ message WebhookConfig {
 message SubscribedAudioCodec {
   string codec = 1;
   bool enabled = 2;
+}
+
+// -----------------------------------------------------------------------------
+// Per-participant call analytics (bale_custom fork addition)
+// -----------------------------------------------------------------------------
+
+// Raw per-participant session analytics emitted once at participant disconnect via
+// ParticipantInfo.analytics in the participant_left / participant_connection_aborted
+// webhook. Contains only raw counters/aggregates collected from SFU internals; NO
+// derived quality scores or formulas. Quality metrics are computed offline.
+message ParticipantAnalytics {
+  string participant_id = 1;
+  string participant_identity = 2;
+  int64  join_time_unix_ms = 3;
+  int64  leave_time_unix_ms = 4;
+  double participation_duration_seconds = 5;
+
+  // upstream (publisher -> SFU) received media, per kind
+  ParticipantMediaStats audio = 6;
+  ParticipantMediaStats video = 7;
+
+  // downstream (SFU -> subscriber) forwarding totals
+  ParticipantForwardingStats forwarding = 8;
+
+  // subscriber-transport send-side BWE / congestion control
+  ParticipantCongestionStats congestion = 9;
+
+  ParticipantAudioCodecMeta audio_codec_meta = 10;
+  string video_codec = 11;
+
+  uint32 simulcast_layer_switch_count = 12;
+  uint32 svc_layer_switch_count = 13;
+}
+
+// Raw transport metrics for a single media kind/direction. Counters are summed over
+// the session; bitrate/jitter/rtt aggregates are computed over the periodic (~5s)
+// stats reports. jitter_avg_ms / rtt_avg_ms are the mean of per-report values (the
+// underlying stats expose per-report max, not a true per-packet mean).
+message ParticipantMediaStats {
+  uint64 packets_received = 1;
+  uint64 packets_lost = 2;
+  uint64 bytes_received = 3;
+  uint64 bitrate_avg_bps = 4;
+  uint64 bitrate_min_bps = 5;
+  uint64 bitrate_max_bps = 6;
+  double jitter_avg_ms = 7;
+  double jitter_max_ms = 8;
+  double rtt_avg_ms = 9;
+  double rtt_max_ms = 10;
+  uint64 packets_retransmitted = 11;
+  uint64 bytes_retransmitted = 12;
+  uint32 nack_count = 13;
+  uint32 pli_count = 14;
+  uint32 fir_count = 15;
+  uint32 tracks_received_count = 16;
+  string codec = 17;
+}
+
+message ParticipantForwardingStats {
+  double audio_forwarded_duration_seconds = 1;
+  double video_forwarded_duration_seconds = 2;
+  uint64 audio_forwarded_bytes = 3;
+  uint64 video_forwarded_bytes = 4;
+  uint32 tracks_subscribed = 5;
+  uint32 audio_tracks_forwarded = 6;
+  uint32 video_tracks_forwarded = 7;
+}
+
+// Send-side bandwidth estimation on the subscriber transport. For an SFU using
+// send-side BWE, the available outgoing bitrate and the subscriber bandwidth
+// estimate are the SAME value as bwe_estimate (kept as a single set, not duplicated).
+message ParticipantCongestionStats {
+  uint64 bwe_estimate_avg_bps = 1;
+  uint64 bwe_estimate_min_bps = 2;
+  uint64 bwe_estimate_max_bps = 3;
+  uint64 target_bitrate_avg_bps = 4;
+  uint64 target_bitrate_min_bps = 5;
+  uint64 target_bitrate_max_bps = 6;
+  // congestion-state transitions toward a more congested state
+  uint32 overuse_event_count = 7;
+  // congestion-state transitions toward a less congested state
+  uint32 underuse_event_count = 8;
+}
+
+message ParticipantAudioCodecMeta {
+  string codec = 1;
+  bool   fec_enabled = 2;
+  bool   dtx_enabled = 3;
+  bool   red_enabled = 4;
 }
