@@ -1,7 +1,7 @@
 package sip
 
 import (
-	"github.com/livekit/protocol/livekit"
+	"github.com/mahdihagh80/protocol/livekit"
 	"github.com/nyaruka/phonenumbers"
 )
 

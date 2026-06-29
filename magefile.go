@@ -26,7 +26,7 @@ import (
 	"path/filepath"
 
 	"github.com/livekit/mageutil"
-	"github.com/livekit/protocol/psrpc"
+	"github.com/mahdihagh80/protocol/psrpc"
 )
 
 var Default = Proto

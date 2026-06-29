@@ -10,7 +10,7 @@ import (
 	"github.com/twitchtv/twirp"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/livekit/protocol/utils/protojson"
+	"github.com/mahdihagh80/protocol/utils/protojson"
 )
 
 // NewCurlPrinter creates a Twirp interceptor that prints a curl commands for each request made.

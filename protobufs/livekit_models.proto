@@ -21,7 +21,7 @@ import "livekit_metrics.proto";
 import "logger/options.proto";
 
 option csharp_namespace = "LiveKit.Proto";
-option go_package = "github.com/livekit/protocol/livekit";
+option go_package = "github.com/mahdihagh80/protocol/livekit";
 option ruby_package = "LiveKit::Proto";
 
 message Pagination {

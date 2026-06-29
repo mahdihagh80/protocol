@@ -19,8 +19,8 @@ import (
 
 	"golang.org/x/exp/maps"
 
-	"github.com/livekit/protocol/logger"
-	"github.com/livekit/protocol/utils/options"
+	"github.com/mahdihagh80/protocol/logger"
+	"github.com/mahdihagh80/protocol/utils/options"
 )
 
 const DefaultQueueSize = 16

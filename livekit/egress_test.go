@@ -20,9 +20,9 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/zap/zapcore"
 
-	"github.com/livekit/protocol/logger"
-	"github.com/livekit/protocol/logger/testutil"
-	"github.com/livekit/protocol/logger/zaputil"
+	"github.com/mahdihagh80/protocol/logger"
+	"github.com/mahdihagh80/protocol/logger/testutil"
+	"github.com/mahdihagh80/protocol/logger/zaputil"
 )
 
 type TestEgressLogOutput struct {

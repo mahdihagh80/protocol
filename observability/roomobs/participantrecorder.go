@@ -1,7 +1,7 @@
 package roomobs
 
 import (
-	"github.com/livekit/protocol/livekit"
+	"github.com/mahdihagh80/protocol/livekit"
 )
 
 type ParticipantReporterResolver interface {

@@ -23,10 +23,10 @@ import (
 	"go.uber.org/zap/zapcore"
 	"golang.org/x/exp/slices"
 
-	"github.com/livekit/protocol/livekit"
-	"github.com/livekit/protocol/logger"
-	"github.com/livekit/protocol/utils"
-	"github.com/livekit/protocol/utils/protojson"
+	"github.com/mahdihagh80/protocol/livekit"
+	"github.com/mahdihagh80/protocol/logger"
+	"github.com/mahdihagh80/protocol/utils"
+	"github.com/mahdihagh80/protocol/utils/protojson"
 )
 
 type RoomConfiguration livekit.RoomConfiguration

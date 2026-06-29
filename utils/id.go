@@ -15,8 +15,8 @@
 package utils
 
 import (
-	"github.com/livekit/protocol/livekit"
-	"github.com/livekit/protocol/utils/guid"
+	"github.com/mahdihagh80/protocol/livekit"
+	"github.com/mahdihagh80/protocol/utils/guid"
 )
 
 const (

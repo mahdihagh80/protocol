@@ -21,7 +21,7 @@
 package livekit
 
 import (
-	agent "github.com/livekit/protocol/livekit/agent"
+	agent "github.com/mahdihagh80/protocol/livekit/agent"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"

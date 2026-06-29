@@ -30,11 +30,11 @@ import (
 	"golang.org/x/exp/slices"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/livekit/protocol/livekit"
-	"github.com/livekit/protocol/logger"
-	"github.com/livekit/protocol/rpc"
-	"github.com/livekit/protocol/utils"
-	"github.com/livekit/protocol/utils/guid"
+	"github.com/mahdihagh80/protocol/livekit"
+	"github.com/mahdihagh80/protocol/logger"
+	"github.com/mahdihagh80/protocol/rpc"
+	"github.com/mahdihagh80/protocol/utils"
+	"github.com/mahdihagh80/protocol/utils/guid"
 	"github.com/livekit/psrpc"
 )
 

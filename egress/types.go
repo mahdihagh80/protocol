@@ -14,7 +14,7 @@
 
 package egress
 
-import "github.com/livekit/protocol/livekit"
+import "github.com/mahdihagh80/protocol/livekit"
 
 const (
 	EgressTypeTemplate = "template"

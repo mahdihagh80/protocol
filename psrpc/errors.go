@@ -19,7 +19,7 @@ import (
 
 	"google.golang.org/protobuf/proto"
 
-	"github.com/livekit/protocol/utils"
+	"github.com/mahdihagh80/protocol/utils"
 	"github.com/livekit/psrpc"
 )
 

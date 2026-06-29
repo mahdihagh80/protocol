@@ -23,10 +23,10 @@ import (
 	"github.com/livekit/psrpc/pkg/middleware"
 	"github.com/livekit/psrpc/pkg/middleware/otelpsrpc"
 
-	"github.com/livekit/protocol/livekit"
-	"github.com/livekit/protocol/logger"
-	"github.com/livekit/protocol/tracer"
-	"github.com/livekit/protocol/utils/must"
+	"github.com/mahdihagh80/protocol/livekit"
+	"github.com/mahdihagh80/protocol/logger"
+	"github.com/mahdihagh80/protocol/tracer"
+	"github.com/mahdihagh80/protocol/utils/must"
 )
 
 type PSRPCConfig struct {

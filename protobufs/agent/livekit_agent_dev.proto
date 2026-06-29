@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package livekit.agent;
 
-option go_package = "github.com/livekit/protocol/livekit/agent";
+option go_package = "github.com/mahdihagh80/protocol/livekit/agent";
 
 // AgentDevMessage is used for IPC between the CLI and agent processes
 // during dev-mode hot reload.

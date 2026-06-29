@@ -5,7 +5,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/livekit/protocol/rpc"
+	"github.com/mahdihagh80/protocol/rpc"
 	"github.com/livekit/psrpc"
 	"google.golang.org/protobuf/types/known/emptypb"
 )

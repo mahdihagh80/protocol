@@ -13,7 +13,7 @@ import (
 	"github.com/livekit/psrpc/pkg/server"
 	"github.com/livekit/psrpc/version"
 )
-import livekit3 "github.com/livekit/protocol/livekit"
+import livekit3 "github.com/mahdihagh80/protocol/livekit"
 
 var _ = version.PsrpcVersion_0_7
 

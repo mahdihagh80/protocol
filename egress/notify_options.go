@@ -15,8 +15,8 @@
 package egress
 
 import (
-	"github.com/livekit/protocol/livekit"
-	"github.com/livekit/protocol/webhook"
+	"github.com/mahdihagh80/protocol/livekit"
+	"github.com/mahdihagh80/protocol/webhook"
 )
 
 func GetEgressNotifyOptions(egressInfo *livekit.EgressInfo) []webhook.NotifyOption {

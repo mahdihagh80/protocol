@@ -22,7 +22,7 @@ package rpc
 
 import (
 	context "context"
-	livekit "github.com/livekit/protocol/livekit"
+	livekit "github.com/mahdihagh80/protocol/livekit"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"

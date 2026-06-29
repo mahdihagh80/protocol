@@ -21,7 +21,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/livekit/protocol/livekit"
+	"github.com/mahdihagh80/protocol/livekit"
 )
 
 func TestGrants(t *testing.T) {

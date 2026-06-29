@@ -3,12 +3,12 @@ package egressobs
 import (
 	"encoding/json"
 
-	"github.com/livekit/protocol/utils/protojson"
+	"github.com/mahdihagh80/protocol/utils/protojson"
 
 	"github.com/pkg/errors"
 
-	"github.com/livekit/protocol/egress"
-	"github.com/livekit/protocol/livekit"
+	"github.com/mahdihagh80/protocol/egress"
+	"github.com/mahdihagh80/protocol/livekit"
 )
 
 type EgressStatus = string

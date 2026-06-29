@@ -28,8 +28,8 @@ import (
 
 	"github.com/puzpuzpuz/xsync/v3"
 
-	"github.com/livekit/protocol/livekit/logger"
-	"github.com/livekit/protocol/utils/must"
+	"github.com/mahdihagh80/protocol/livekit/logger"
+	"github.com/mahdihagh80/protocol/utils/must"
 )
 
 func Proto(val proto.Message) zapcore.ObjectMarshaler {

@@ -24,9 +24,9 @@ import (
 	"github.com/go-jose/go-jose/v3/jwt"
 	"github.com/stretchr/testify/require"
 
-	"github.com/livekit/protocol/livekit"
-	"github.com/livekit/protocol/utils"
-	"github.com/livekit/protocol/utils/guid"
+	"github.com/mahdihagh80/protocol/livekit"
+	"github.com/mahdihagh80/protocol/utils"
+	"github.com/mahdihagh80/protocol/utils/guid"
 )
 
 func TestAccessToken(t *testing.T) {

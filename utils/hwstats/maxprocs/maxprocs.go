@@ -52,7 +52,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/livekit/protocol/utils/hwstats"
+	"github.com/mahdihagh80/protocol/utils/hwstats"
 )
 
 var once sync.Once

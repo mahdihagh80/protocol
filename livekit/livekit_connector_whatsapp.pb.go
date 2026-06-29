@@ -21,7 +21,7 @@
 package livekit
 
 import (
-	_ "github.com/livekit/protocol/livekit/logger"
+	_ "github.com/mahdihagh80/protocol/livekit/logger"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	durationpb "google.golang.org/protobuf/types/known/durationpb"

@@ -3,7 +3,7 @@ package utils
 import (
 	"testing"
 
-	"github.com/livekit/protocol/livekit"
+	"github.com/mahdihagh80/protocol/livekit"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

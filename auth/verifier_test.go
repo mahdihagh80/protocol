@@ -23,7 +23,7 @@ import (
 	"github.com/go-jose/go-jose/v3/jwt"
 	"github.com/stretchr/testify/require"
 
-	"github.com/livekit/protocol/auth"
+	"github.com/mahdihagh80/protocol/auth"
 )
 
 func TestVerifier(t *testing.T) {

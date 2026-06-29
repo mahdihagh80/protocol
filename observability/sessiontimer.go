@@ -3,7 +3,7 @@ package observability
 import (
 	"time"
 
-	"github.com/livekit/protocol/utils/options"
+	"github.com/mahdihagh80/protocol/utils/options"
 )
 
 type SessionTimer struct {

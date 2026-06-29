@@ -3,8 +3,8 @@ package agent
 import (
 	"time"
 
-	"github.com/livekit/protocol/auth"
-	"github.com/livekit/protocol/livekit"
+	"github.com/mahdihagh80/protocol/auth"
+	"github.com/mahdihagh80/protocol/livekit"
 )
 
 func BuildAgentToken(

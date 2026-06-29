@@ -1,4 +1,4 @@
-module github.com/livekit/protocol
+module github.com/mahdihagh80/protocol
 
 go 1.26
 

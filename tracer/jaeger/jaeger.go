@@ -14,8 +14,8 @@ import (
 	sdkresource "go.opentelemetry.io/otel/sdk/resource"
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 
-	"github.com/livekit/protocol/logger"
-	"github.com/livekit/protocol/utils/must"
+	"github.com/mahdihagh80/protocol/logger"
+	"github.com/mahdihagh80/protocol/utils/must"
 )
 
 // Configure Jaeger tracer.

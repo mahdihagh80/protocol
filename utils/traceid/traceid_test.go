@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/livekit/protocol/utils/guid"
-	"github.com/livekit/protocol/utils/traceid"
+	"github.com/mahdihagh80/protocol/utils/guid"
+	"github.com/mahdihagh80/protocol/utils/traceid"
 )
 
 func TestIDToken(t *testing.T) {
